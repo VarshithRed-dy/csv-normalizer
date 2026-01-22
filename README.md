@@ -168,7 +168,3 @@ Application logs are stored in `logs/app.log` with the following format:
 2. Add routes in `app/routes.py`
 3. Write tests in `tests/test_processor.py`
 4. Run tests before committing
-
-## License
-
-MIT License
